@@ -1,0 +1,150 @@
+
+:root {
+    --primary-color: #2c3e50;
+    --accent-color: #d4af37; /* ذهبي ليناسب شعار CV */
+    --bg-color: #f4f7f6;
+    --card-bg: rgba(255, 255, 255, 0.8);
+    --text-color: #333;
+}
+
+[data-theme="dark"] {
+    --primary-color: #ecf0f1;
+    --bg-color: #1a1a2e;
+    --card-bg: rgba(255, 255, 255, 0.1);
+    --text-color: #fff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    background: var(--bg-color);
+    color: var(--text-color);
+    transition: 0.3s ease;
+    padding: 20px;
+}
+
+.container{
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.glass-card {
+    background: var(--card-bg);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.glass-card:hover {
+    transform: translateY(-5px);
+}
+
+.main-header {
+    text-align: center;
+    border-top: 5px solid var(--accent-color);
+}
+
+.contact-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+    font-size: 0.9rem;
+}
+
+.contact-grid i { color: var(--accent-color); }
+
+.main-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    .main-content { grid-template-columns: 1fr; }
+}
+
+h3 {
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    color: var(--accent-color);
+}
+
+.timeline-item {
+    border-right: 2px solid var(--accent-color);
+    padding-right: 15px;
+    margin-bottom: 15px;
+}
+
+.skills-list { list-style: none; }
+.skills-list li::before { content: "⚡ "; }
+
+.progress-bar {
+    background: #ddd;
+    height: 8px;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+.progress-bar div {
+    background: var(--accent-color);
+    height: 100%;
+    border-radius: 5px;
+}
+
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1000;
+}
+
+#theme-btn {
+    padding: 10px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    background: var(--accent-color);
+    color: white;
+}
+
+.print-btn {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+header-container {
+    display: flex; /* يجعل العناصر بجانب بعضها */
+    align-items: center; /* يوازن العناصر عمودياً */
+    gap: 20px; /* المسافة بين الصورة والاسم */
+    direction: rtl; /* للتأكد من التنسيق العربي من اليمين لليسار */
+}
+
+.profile-img {
+    width: 150px; /* تحكم في حجم الصورة من هنا */
+    height: 150px;
+    border-radius: 50px; /* إذا كنت تريد زوايا منحنية بدلاً من دائرة كاملة */
+    object-fit: cover;
+    border: 2px solid #ccc;
+    object-position: top;
+}
+
+.info-text h1 {
+    margin: 0;
+    font-size: 24px;
+}
+  
